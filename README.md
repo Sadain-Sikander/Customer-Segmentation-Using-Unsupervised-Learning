@@ -73,3 +73,13 @@ K-Means clustering effectively grouped customers based on their purchasing behav
 ---
 
 ##  Repository Structure
+customer-segmentation-kmeans/
+├── Mall_Customers.csv
+├── customer_segmentation.ipynb
+└── README.md
+
+---
+
+## 🔗 Author
+**Sadain Sikandar**  
+BS IT Undergraduate | Data Analytics & Machine Learning Enthusiast
