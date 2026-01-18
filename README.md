@@ -1,11 +1,11 @@
 # Customer Segmentation Using Unsupervised Learning (K-Means)
 
-## 📌 Objective
+##  Objective
 The objective of this project is to segment mall customers based on their spending behavior using unsupervised learning techniques. By identifying distinct customer groups, the project aims to provide actionable insights and targeted marketing strategies for each segment.
 
 ---
 
-## 📂 Dataset
+##  Dataset
 **Mall Customers Dataset**
 
 The dataset contains customer demographic and behavioral information, including:
@@ -17,7 +17,7 @@ The dataset contains customer demographic and behavioral information, including:
 
 ---
 
-## 🛠️ Approach
+##  Approach
 The project follows a structured data analysis and machine learning workflow:
 
 1. **Data Loading & Cleaning**
@@ -48,7 +48,7 @@ The project follows a structured data analysis and machine learning workflow:
 
 ---
 
-## 📊 Results & Findings
+##  Results & Findings
 The analysis identified **5 distinct customer segments**, each with unique spending patterns and income levels. These segments can be leveraged to design targeted marketing campaigns, improve customer engagement, and optimize business strategies.
 
 ### Example Insights:
@@ -58,7 +58,7 @@ The analysis identified **5 distinct customer segments**, each with unique spend
 
 ---
 
-## 📈 Tools & Technologies Used
+##  Tools & Technologies Used
 - Python
 - Pandas, NumPy
 - Matplotlib, Seaborn
@@ -67,9 +67,9 @@ The analysis identified **5 distinct customer segments**, each with unique spend
 
 ---
 
-## ✅ Conclusion
+##  Conclusion
 K-Means clustering effectively grouped customers based on their purchasing behavior. Dimensionality reduction techniques helped visualize and interpret clusters, enabling data-driven marketing strategy development.
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
